@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/%E2%AC%87%20Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
+  <a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
   &nbsp;
   <a href="docs/INSTALL.md"><img alt="Install guide" src="https://img.shields.io/badge/%F0%9F%93%96%20Install-guide-1e293b?style=for-the-badge"></a>
 </p>
@@ -39,17 +39,15 @@ During 4K playback, JioHotstar shows an **"Asli 4K" badge and its logo** in the 
 
 Unbadge is a separate app for your LG TV. It opens JioHotstar's own TV web app, the same one the official LG app uses, and **hides that corner overlay**. Nothing else changes.
 
-- ✅ Your own account and plan
-- ✅ 4K picture quality
-- ✅ Live matches, movies, shows, subtitles, languages
-- ❌ No "Asli 4K" badge
-- ❌ No corner logo during 4K playback
+**What stays the same:** your own account and plan, 4K picture quality, and live matches, movies, shows, subtitles and languages.
+
+**What's hidden:** the "Asli 4K" badge and the corner logo during 4K playback.
 
 <sub>Prefer to keep the logo? Set `HIDE_CORNER_LOGO` to `false` in `src/webOSUserScripts/userScript.js` and build it yourself.</sub>
 
 ## Download
 
-<a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/%E2%AC%87%20Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
+<a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
 
 This always downloads the **latest version**. The file is `unbadge.ipk`, the app you'll send to your TV.
 
@@ -61,11 +59,11 @@ You can't install it by just copying it to the TV. Follow the **[install guide](
 
 | You need | Details |
 |---|---|
-| 📺 An LG smart TV | **Tested on an LG G4 OLED with webOS 26.** Other recent LG TVs will probably work but haven't been tested yet. [Tell us](../../issues/new/choose) how it goes! |
-| 🇮🇳 To be in India | JioHotstar only streams in India, the same as the official app. |
-| 💻 A computer | Windows, Mac or Linux, on the **same Wi-Fi** as your TV. Only needed to install. |
-| 👤 A free LG Developer account | Takes 2 minutes to create. We show you how. |
-| ⏱️ About 20 minutes | Only the first time. |
+| An LG smart TV | **Tested on an LG G4 OLED with webOS 26.** Other recent LG TVs will probably work but haven't been tested yet. [Tell us](../../issues/new/choose) how it goes! |
+| To be in India | JioHotstar only streams in India, the same as the official app. |
+| A computer | Windows, Mac or Linux, on the **same Wi-Fi** as your TV. Only needed to install. |
+| A free LG Developer account | Takes 2 minutes to create. We show you how. |
+| About 20 minutes | Only the first time. |
 
 **No root required.** You **sideload** Unbadge (install it from your computer instead of the LG app store) using LG's own official "Developer Mode", which is made for exactly this.
 
@@ -77,7 +75,7 @@ You can't install it by just copying it to the TV. Follow the **[install guide](
 4. **[Download Unbadge](../../releases/latest/download/unbadge.ipk)** (`unbadge.ipk`)
 5. **Send it to your TV** with Dev Manager, then open **Unbadge** on the TV
 
-👉 **[Step-by-step install guide (with every click explained)](docs/INSTALL.md)**
+**[Step-by-step install guide (with every click explained)](docs/INSTALL.md)**
 
 ## Good to know
 
