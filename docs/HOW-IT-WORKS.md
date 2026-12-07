@@ -4,7 +4,7 @@ This page is for developers. If you just want to install Unbadge, see the [insta
 
 ## The short version
 
-On LG TVs, JioHotstar runs as a web app in the TV's built-in web engine. Unbadge is a tiny webOS app that opens that same publicly served TV web app and adds **one stylesheet** that hides the "Asli 4K" overlay (the badge and the corner logo shown with it during 4K playback).
+On LG TVs, JioHotstar runs as a web app in the TV's built-in web engine. Unbadge is a tiny webOS app that opens that same publicly served TV web app and adds **one stylesheet** that hides the "Asli 4K" overlay (the badge and the corner logo shown with it during 4K playback) and removes the black box behind subtitles.
 
 - No JioHotstar code is copied, bundled or modified.
 - Nothing about playback, DRM, sign-in or subscriptions is touched. Video plays in the TV's own web engine, exactly as it would otherwise.
@@ -30,11 +30,17 @@ The badge and logo are drawn as an overlay on top of the video, in the app's int
 
 `HIDE_CORNER_LOGO` at the top of the userscript turns the logo part off.
 
+## Subtitles
+
+The app's own stylesheet gives each subtitle line (`.shaka-text-container span`) an 80% black background. Unbadge makes that background transparent and adds a dark `text-shadow` outline so the text stays readable on bright scenes. The text, timing and language are unchanged.
+
+`CLEAR_SUBTITLE_BOX` at the top of the userscript turns this off.
+
 Nothing else on the page is changed.
 
 ## Verified on
 
-LG OLED65G46LA (G4), webOS 26 (`11.2.0`, Chromium 132): 4K (3840×2160) playback with the badge and corner logo hidden.
+LG OLED65G46LA (G4), webOS 26 (`11.2.0`, Chromium 132): 4K (3840×2160) playback with the badge and corner logo hidden, and subtitles without the black box.
 
 ## If the badge comes back
 

@@ -123,7 +123,7 @@ That's normal after you **update, reinstall or remove** Unbadge, or after the De
 - During playback, open the **Quality** menu and choose **Asli 4K** or **Auto**.
 - 4K needs a fast connection (around 25 Mbps or more).
 
-Unbadge doesn't change the picture quality. It only hides the badge and corner logo.
+Unbadge doesn't change the picture quality. It only hides the badge and corner logo, and restyles subtitles.
 
 ## Advanced: connecting to the TV with SSH
 

@@ -5,7 +5,7 @@
 <h1 align="center">Unbadge for LG TVs</h1>
 
 <p align="center">
-  An <b>unofficial, community-made</b> app for LG TVs that hides the <b>"Asli 4K" badge and corner logo</b> while you watch JioHotstar in 4K.
+  An <b>unofficial, community-made</b> app for LG TVs that hides the <b>"Asli 4K" badge and corner logo</b> while you watch JioHotstar in 4K, and removes the black box behind subtitles.
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/%E2%AC%87%20Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
+  <a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
   &nbsp;
-  <a href="docs/INSTALL.md"><img alt="Install guide" src="https://img.shields.io/badge/%F0%9F%93%96%20Install-guide-1e293b?style=for-the-badge"></a>
+  <a href="docs/INSTALL.md"><img alt="Install guide" src="https://img.shields.io/badge/Install-guide-1e293b?style=for-the-badge"></a>
 </p>
 
 ---
@@ -37,19 +37,17 @@
 
 During 4K playback, JioHotstar shows an **"Asli 4K" badge and its logo** in the corner of the screen, and they stay there the whole time.
 
-Unbadge is a separate app for your LG TV. It opens JioHotstar's own TV web app, the same one the official LG app uses, and **hides that corner overlay**. Nothing else changes.
+Unbadge is a separate app for your LG TV. It opens JioHotstar's own TV web app, the same one the official LG app uses, and **hides that corner overlay**. It also removes the black box behind subtitles. Nothing else changes.
 
-- ✅ Your own account and plan
-- ✅ 4K picture quality
-- ✅ Live matches, movies, shows, subtitles, languages
-- ❌ No "Asli 4K" badge
-- ❌ No corner logo during 4K playback
+**What stays the same:** your own account and plan, 4K picture quality, and live matches, movies, shows, subtitle and audio languages.
 
-<sub>Prefer to keep the logo? Set `HIDE_CORNER_LOGO` to `false` in `src/webOSUserScripts/userScript.js` and build it yourself.</sub>
+**What's hidden:** the "Asli 4K" badge and the corner logo during 4K playback, and the black box behind subtitles (they get a dark outline instead, so they stay readable).
+
+<sub>Prefer to keep the logo or the subtitle box? Set `HIDE_CORNER_LOGO` or `CLEAR_SUBTITLE_BOX` to `false` in `src/webOSUserScripts/userScript.js` and build it yourself.</sub>
 
 ## Download
 
-<a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/%E2%AC%87%20Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
+<a href="../../releases/latest/download/unbadge.ipk"><img alt="Download Unbadge" src="https://img.shields.io/badge/Download-unbadge.ipk-c9a24a?style=for-the-badge"></a>
 
 This always downloads the **latest version**. The file is `unbadge.ipk`, the app you'll send to your TV.
 
@@ -61,11 +59,11 @@ You can't install it by just copying it to the TV. Follow the **[install guide](
 
 | You need | Details |
 |---|---|
-| 📺 An LG smart TV | **Tested on an LG G4 OLED with webOS 26.** Other recent LG TVs will probably work but haven't been tested yet. [Tell us](../../issues/new/choose) how it goes! |
-| 🇮🇳 To be in India | JioHotstar only streams in India, the same as the official app. |
-| 💻 A computer | Windows, Mac or Linux, on the **same Wi-Fi** as your TV. Only needed to install. |
-| 👤 A free LG Developer account | Takes 2 minutes to create. We show you how. |
-| ⏱️ About 20 minutes | Only the first time. |
+| An LG smart TV | **Tested on an LG G4 OLED with webOS 26.** Other recent LG TVs will probably work but haven't been tested yet. [Tell us](../../issues/new/choose) how it goes! |
+| To be in India | JioHotstar only streams in India, the same as the official app. |
+| A computer | Windows, Mac or Linux, on the **same Wi-Fi** as your TV. Only needed to install. |
+| A free LG Developer account | Takes 2 minutes to create. We show you how. |
+| About 20 minutes | Only the first time. |
 
 **No root required.** You **sideload** Unbadge (install it from your computer instead of the LG app store) using LG's own official "Developer Mode", which is made for exactly this.
 
@@ -77,7 +75,7 @@ You can't install it by just copying it to the TV. Follow the **[install guide](
 4. **[Download Unbadge](../../releases/latest/download/unbadge.ipk)** (`unbadge.ipk`)
 5. **Send it to your TV** with Dev Manager, then open **Unbadge** on the TV
 
-👉 **[Step-by-step install guide (with every click explained)](docs/INSTALL.md)**
+**[Step-by-step install guide (with every click explained)](docs/INSTALL.md)**
 
 ## Good to know
 
@@ -94,7 +92,7 @@ Still stuck? [Open an issue](../../issues/new/choose) and tell us your TV model.
 
 ## Is it safe?
 
-- **No JioHotstar code is included or changed.** Unbadge only adds one style rule that hides the corner overlay on your own screen. The video itself is never touched.
+- **No JioHotstar code is included or changed.** Unbadge only adds one stylesheet that hides the corner overlay and restyles subtitles on your own screen. The video itself is never touched.
 - **No data collection.** No ads, no tracking, no servers. All the code is here for anyone to check.
 - **Nothing is unlocked.** It doesn't give you free content or get around subscriptions or DRM.
 - **Easy to remove.** Delete it like any other app. This signs you out of JioHotstar on the TV, so sign in again in the official app.
@@ -112,7 +110,7 @@ Using unofficial apps may go against the streaming service's terms of use. Use i
 
 - Unbadge is **unofficial** and is **not made by, affiliated with or endorsed by** JioStar, JioHotstar, Star India, Disney or LG.
 - It's **free, for personal use only**. Don't sell it.
-- It **includes no JioHotstar code**, **doesn't bypass DRM or subscriptions**, and **doesn't download or share video**. It only hides an on-screen overlay on your own TV.
+- It **includes no JioHotstar code**, **doesn't bypass DRM or subscriptions**, and **doesn't download or share video**. It only changes how the app's on-screen interface looks on your own TV.
 - You **use it at your own risk** and are responsible for following the service's and LG's terms.
 - Product names are trademarks of their owners and are mentioned only to describe compatibility. No endorsement is implied.
 

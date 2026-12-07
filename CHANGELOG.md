@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- Subtitles no longer have a black box behind them. They get a dark outline instead, so they stay readable on bright scenes. Set `CLEAR_SUBTITLE_BOX` to `false` in the userscript to keep the box.
+- Docs: plain text instead of emojis.
+
 ## 1.1.2
 
 - Docs: updating, reinstalling or removing Unbadge can sign you out of JioHotstar on the TV, including the official app, since both share the same sign-in.
