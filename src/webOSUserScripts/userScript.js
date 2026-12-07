@@ -13,6 +13,7 @@
   // true  = hide the Asli 4K badge AND the corner logo shown with it
   // false = hide only the Asli 4K badge
   var HIDE_CORNER_LOGO = true;
+  var CLEAR_SUBTITLE_BOX = true;
   // -------------------------------------------------------------------------
 
   var STYLE_ID = 'unbadge';
@@ -41,6 +42,12 @@
     var style = document.createElement('style');
     style.id = STYLE_ID;
     style.textContent = selectors.join(',\n') + ' { display: none !important; }';
+    if (CLEAR_SUBTITLE_BOX) {
+      style.textContent += '\n.shaka-text-container span {' +
+        ' background: transparent !important;' +
+        ' text-shadow: 0 0 4px #000, 0 0 4px #000, 2px 2px 3px #000, -2px -2px 3px #000,' +
+        ' 2px -2px 3px #000, -2px 2px 3px #000 !important; }';
+    }
     root.appendChild(style);
     return true;
   }

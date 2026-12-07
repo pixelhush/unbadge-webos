@@ -12,7 +12,7 @@ Unbadge is an **independent, unofficial, non-commercial community project**. It 
 
 ## 3. What Unbadge does, and what it doesn't
 
-Unbadge is a small launcher for LG webOS TVs. It opens JioHotstar's own publicly served TV web app in the TV's web engine and applies a **cosmetic style rule** that hides the **"Asli 4K" overlay** (a promotional badge and the corner logo shown with it during 4K playback) in the app's on-screen interface, on the viewer's own screen. This is similar to how browser extensions let users change how a website looks on their own device.
+Unbadge is a small launcher for LG webOS TVs. It opens JioHotstar's own publicly served TV web app in the TV's web engine and applies a **cosmetic style rule** that hides the **"Asli 4K" overlay** (a promotional badge and the corner logo shown with it during 4K playback) and removes the black box behind subtitles, in the app's on-screen interface, on the viewer's own screen. This is similar to how browser extensions let users change how a website looks on their own device.
 
 Unbadge **does not**:
 
